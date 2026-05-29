@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+
+# Build output
+.next
+out
+
+# Env files — never commit anything except the .example template.
+# A single overlooked `.env` is how API keys end up on GitHub.
+.env
+.env.*
+!.env.example
+
+# TypeScript build info
+*.tsbuildinfo
+next-env.d.ts
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode
+.idea
